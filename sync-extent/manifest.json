@@ -1,0 +1,13 @@
+{
+  "name": "sync-extent",
+  "label": "Sync Extent",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.15.0",
+  "author": "AME",
+  "description": "Même vue sur toutes les webmaps",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasConfig": true
+  }
+}
